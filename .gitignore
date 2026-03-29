@@ -4,3 +4,24 @@
 *.tfvars
 *.tfstate.backup
 *.txt
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# AWS CLI / binaries
+aws/
+*.zip
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
